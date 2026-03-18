@@ -1,0 +1,435 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+header{
+    background-image: url("../img/orqafon.png   ");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+nav .container{
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo .chiziq{
+    display: none;
+}
+.logo{
+    width: 20%;
+    display: flex;
+    align-items: center;
+}
+.logo img{
+    width:100%;
+}
+.logo .chiziq{
+    width: 20%;
+}
+ul{
+    display: flex;
+    gap: 20px;
+    list-style: none ;
+}
+ul li a{
+    font-family: "Rubik", sans-serif;
+    text-decoration: none;
+    color: #fff;
+    transition: all 0.3s ease-in-out;
+}
+ul li a:hover{
+    color: #F39C11;
+}
+.logobtn{
+    display: flex;
+    gap: 20px;
+}
+.logobtn button{
+    border: none;
+    background-color: #FFFFFF4D;
+    color: #fff;
+    font-size: 25px;
+    padding: 20px;
+    border-radius: 40px;
+}
+.hero .container{
+    padding: 50px 0;
+}
+.hero .container .cofetitle h1{
+    font-family: "Lobster", sans-serif;
+    color: #fff;
+    font-weight: 400;
+    font-size: 90px;
+    text-align: center;
+    margin-bottom: 700px;
+}
+.hero .container .cofetitle button{
+    display: flex;
+    margin: 0 auto;
+    padding:10px 15px;
+    transform: rotatez(90deg);
+    border: none;
+    border-radius: 20px;
+    background-color: #F39C11;
+    color: #fff;
+    font-size: 20px;
+}
+.about{
+    background-color: #FFF4D8;
+}
+.about .container{
+    padding: 50px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.abouttitle{
+    width: 47%;
+}
+.abouttitle h4{
+    font-family: "Lobster", sans-serif;
+    font-weight: 400;
+    font-size: 50px;
+    margin-bottom:30px;
+}
+.abouttitle p{
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    color: #555555;
+    margin-bottom: 20px;
+}
+.abouttitle button{
+    border: none;
+    padding: 15px 20px;
+    border-radius:10px;
+    background-color: #F39C11;
+    color: #fff;
+}
+.aboutimg{
+    width:47%;
+}
+.aboutimg img{
+    width: 100%;
+}
+.features{
+    background-color: #3D210C;
+}
+.features .container{
+    padding: 50px 0;
+}
+.features_title{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.features .container h1{
+    font-weight: 400;
+    font-size: 50px;
+    font-family: "Lobster", sans-serif;
+    text-align: center;
+    color: #FFF4D8;
+    margin-bottom: 40px;
+}
+.features .container .featurestitle{
+    width:20%;
+}
+.featurestitle img{
+    margin: 0 auto;
+    display: block;
+    margin-bottom: 20px;
+}
+.featurestitle h2{
+    font-family: "Rubik", sans-serif;
+    text-align: center;
+    color: #FFF4D8;
+    font-weight: 600;
+    font-size:30px;
+    margin-bottom: 20px;
+}
+.featurestitle p{
+    font-family: "Rubik", sans-serif;
+    color: #FFF4D8;
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+}
+.our_menu{
+    background-color: #FFF4D8;
+}
+.our_menu .container{
+    padding: 50px 0;
+}
+.menubtn{
+    display: flex;
+    justify-content: flex-end;
+}
+.our_menu .container .menuh{
+    font-family: "Lobster", sans-serif;
+    text-align: center;
+    font-weight: 400;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+.our_menu .container .menubtn button{
+    border: none;
+    padding: 20px 30px;
+    margin-bottom: 40px;
+    background-color: #F39C11;
+    color: #fff;
+    border-radius: 10px;
+}
+.menutitle{
+    display: flex;
+    justify-content:space-between;
+}
+.menu{
+    border-radius: 30px;
+    padding: 20px 20px;
+    width: 30%;
+    background-color: #fff;
+}
+.menu img{
+    display: flex;
+    margin: 0 auto;
+    width: 100%;
+    margin-bottom: 20px;
+}
+.menu_h{
+    font-weight: 400;
+    font-size: 30px;
+    font-family: "Rubik", sans-serif;
+    text-align: start;
+}
+.star{
+    gap: 5px;
+    display: flex;
+    margin-bottom: 10px;
+}
+.star i{
+    color: #F39C11;
+}
+.menu p{
+    font-weight: 400;
+    font-size: 20px;
+    font-family: "Rubik", sans-serif;
+    color: #555555;
+    margin-bottom: 30px;
+}
+.menubox{
+    display: flex;
+    justify-content: space-between;
+}
+.menubox h1{
+    font-weight: 700;
+    font-size: 50px;
+}
+.menubox button{
+    border-radius: 15px;
+    padding: 10px 20px;
+    border: #F39C11 solid 2px;
+    background-color: #fff;
+    color: #F39C11;
+}
+footer{
+    background-color: #3D210C;
+}
+footer .container{
+    display: flex;
+    justify-content: space-between;
+    padding:50px 0;
+}
+.footertitle{
+    width: 33%;
+}
+.footertitle img{
+    margin-bottom: 20px;
+}
+.footertitle p{
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    color:#FFF4D8;
+    margin-bottom: 20px;
+}
+.footerlogo i{
+    color: #FFF4D8;
+    font-size: 20px;
+    gap: 10px;
+}
+.footertitle h2{
+    font-family: "Rubik", sans-serif;
+    color: #FFF4D8;
+    margin-bottom: 20px;
+}
+.titleemg{
+    display: flex;
+    gap: 10px;
+}
+.titleemg i{
+    color: #FFF4D8;
+}
+input {
+    padding: 10px;
+    width: 100%;
+    border: 1px solid gray;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+ button {
+    background-color: #F39C11;
+    padding: 15px 30px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+@media(max-width:1200px){
+    nav .container{
+        padding: 20px;
+    }
+    .about .container{
+        padding: 50px;
+    }
+    .abouttitle p{
+        font-size: 18px;
+    }
+    .features .container{
+        padding: 50px;
+    }    
+    .our_menu .container{
+        padding: 50px;
+    }
+    footer .container{
+        padding: 50px;
+    }
+}
+@media(max-width:1100px){
+    .logobtn button{
+        padding: 18px;
+    }
+    .hero .container .cofetitle h1{
+        font-size:80px;
+    }
+    .abouttitle h4{
+        font-size: 40px;
+    }
+    .abouttitle p{
+        font-size: 16px;
+    }
+}
+@media(max-width:1000px){
+    .logobtn button{
+        padding: 16px;
+    } .hero .container .cofetitle h1{
+        font-size:70px;
+    }
+    .abouttitle h4{
+        font-size: 35px;
+    }
+    .abouttitle p{
+        font-size: 14px;
+    }
+}
+@media(max-width:900px){
+    .logobtn button{
+        padding: 14px;
+    }
+    .hero .container .cofetitle h1{
+        font-size:60px;
+    }
+    .abouttitle h4{
+        font-size: 30px;
+    }
+    .abouttitle p{
+        font-size: 12px;
+    }
+}
+@media(max-width:700px){
+    .logo{
+        width: 30%;
+        display: flex;
+        align-items: center;
+    }
+    .logobtn button{
+        padding: 12px;
+    }
+    .logo .chiziq{
+        display: flex;
+    }
+    ul{
+        display:none;
+    }
+    header{
+        background-image: url("../img/orfqafon2.png   ");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .hero .container .cofetitle h1{
+        font-size:50px;
+    }
+    .abouttitle h4{
+        font-size: 30px;
+    }
+    .abouttitle p{
+        font-size: 18px;
+    }
+    .about .container{
+        flex-direction: column;
+    }   
+    .abouttitle{
+        width: 100%;
+    }
+    .abouttitle h4{
+        text-align: center;
+    }
+    .abouttitle p{
+        text-align: center;
+    }
+    .aboutimg{
+        width:100%;
+    }
+    .abouttitle button{
+        margin: 0 auto;
+        display: flex;
+        margin-bottom: 20px;
+    }
+    .features .container .featurestitle{
+        width:100%;
+        margin-bottom: 30px;
+    }
+    .features_title{
+        flex-direction: column;
+    }
+    .chziq{
+        border: solid 3px #FFF4D8;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    .features .container{
+        padding: 50px;
+    } 
+    .our_menu .container .menutitle{
+        gap: 20px;
+        flex-direction: column;
+    }
+    .menu{
+        width: 100%;
+    }
+    footer .container{
+        flex-direction: column;
+    }
+    .footertitle{
+        width: 100%;
+        margin-bottom: 50px;
+    }
+}
